@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lava Store</title>
+    <link rel="stylesheet" href="./styling/style.css">
+    <link rel="stylesheet" href="./styling/store.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="./index.html"><img src="./assets/logo.svg" alt=""></a></li>
+            <li><a href="./store.html">Store</a>
+            <li class="dropdown"><a href="">LAVA ME</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./store.html">LAVA ME 4 Carbon</a></li>
+                    <li><a href="./store.html">LAVA ME 4 Spruce</a></li>
+                    <li><a href="./store.html">LAVA ME Play</a></li>
+                    <li><a href="./store.html">LAVA ME 3</a></li>
+                    <li><a href="./store.html">LAVA ME 2</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="./store.html">BLUE LAVA</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./store.html">BLUE LAVA Touch</a></li>
+                    <li><a href="./store.html">BLUE LAVA Original</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="">LAVA U</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">LAVA U</a></li>
+                </ul>
+            </li>
+            <li><a href="">Sounds & Loops</a></li>
+            <li><a href="">LAVA+</a></li>
+            <li class="dropdown"><a href="">Accessories</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">LAVA ME 4 Carbon</a></li>
+                    <li><a href="#">LAVA ME 4 Spruce</a></li>
+                    <li><a href="#">LAVA ME Play</a></li>
+                    <li><a href="#">LAVA ME 3</a></li>
+                    <li><a href="#">LAVA ME 2</a></li>
+                    <li><a href="#">BLUE LAVA</a></li>
+                    <li><a href="#">LAVA ME PRO</a></li>
+                    <li><a href="#">LAVA U</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="./support.html">Support</a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <p>Help center</p>
+                    </li>
+                    <li><a href="#">Payment methods</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">REturn & refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of use</a></li>
+                </ul>
+            </li>
+            <li><a href="./form.html"><img src="./assets/person.svg" alt=""></a></li>
+            <li><a href=""><img src="./assets/world.svg" alt=""></a></li>
+        </ul>
+    </nav>
+    <header class="store-header">
+        <h1>Lava Store</h1>
+    </header>
+
+    <main class="store-main">
+        <section class="product-list">
+            <div class="product">
+                <img src="./assets/bg.jpg" alt="Product 1">
+                <h2>LAVA ME 3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla tempore a repellat molestias iste perferendis ut omnis! Adipisci, labore rem. </p>
+                <div class="popup-overlay" id="popup">
+                    <div class="popup-content">
+                        <h2>Product Added to Cart!</h2>
+                        <button onclick="hidePopup()">Close</button>
+                    </div>
+                </div>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g2.jpg" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur sapiente molestiae illum earum asperiores sunt aliquid deleniti, libero eum quisquam,</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g3.jpg" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos veniam minima nesciunt porro nemo fugiat, numquam qui maiores tempora sed.</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g4.jpg" alt="Product 2">
+                <h2>LAVA ME 4 Spruce</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non rem deserunt iure quis dicta, eaque sunt eos consequatur aspernatur esse!</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g5.jpg" alt="Product 2">
+                <h2>LAVA U</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g6.jpg" alt="Product 2">
+                <h2>LAVA ME 4 Carbon</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g7.png" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g8.jpg" alt="Product 2">
+                <h2>BLUE LAVA Touch</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g9.jpg" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g10.jpg" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/bg.jpg" alt="Product 1">
+                <h2>LAVA ME 3</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta quia pariatur fuga recusandae corrupti, doloribus provident, mollitia qui nesciunt excepturi quas, assumenda cum?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./assets/g2.jpg" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus, maiores fugiat? Esse maiores reiciendis aliquid, facere alias ratione sit nisi sunt?</p>
+                <button class="btn" onclick="showPopup()" >Add to Cart</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="store-footer">
+        <p>&copy; 2024 Lava Store. All rights reserved.</p>
+    </footer>
+
+    <script src="./scrpt.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+/* Resetting default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+
+/* Container styles */
+.container {
+    max-width: 800px;
+    margin: 20px auto 100px auto ;
+    padding: 0 20px;
+}
+
+/* Heading styles */
+.container h1 {
+    margin-bottom: 20px;
+}
+
+.container h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph styles */
+.container p {
+    margin-bottom: 15px;
+}
+
+/* List styles */
+.container ul {
+    margin-bottom: 15px;
+}
+
+.container ul li {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+/* Footer styles */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    margin-top: 30px;
+}

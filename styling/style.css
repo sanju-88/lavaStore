@@ -1,0 +1,485 @@
+body {
+	overflow-x: hidden;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+}
+body::-webkit-scrollbar {
+	display: none;
+}
+@media (min-width: 1216px) {
+	body {
+		font-size: 16px;
+	}
+}
+@media screen and (max-width: 768px) {
+	.menu-btn {
+		display: flex;
+	}
+	.categories {
+		display: none;
+		flex-direction: column;
+		position: absolute;
+		top: 60px;
+		left: 0;
+		width: 100%;
+		background-color: #333;
+	}
+	.nav {
+		justify-content: center;
+	}
+
+	.nav .show {
+		display: flex;
+	}
+
+	.nav .categories a {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.nav li {
+		margin: 10px 0;
+	}
+	.section {
+		height: 100vh;
+		width: 100%;
+	}
+
+	.connections-cards {
+		flex-wrap: wrap;
+	}
+	.im-card {
+		height: 100px;
+		width: 100px;
+		margin-top: 10px;
+		padding: 20px;
+	}
+}
+* {
+	margin: 0;
+	padding: 0;
+	font-family: "Open Sans", sans-serif;
+	animation: ease-in-out 0.8s alternate forwards linear;
+}
+nav ul {
+	display: flex;
+	list-style-type: none;
+	justify-content: space-evenly;
+	align-items: center;
+	padding: 20px 0;
+}
+nav ul li a{
+	text-decoration: none;
+	color: #000;
+	padding: 10px;
+	border-radius: 8px;
+}
+nav ul li a:hover{
+	background-color: rgba(0, 0, 0, 0.123);
+}
+nav ul li a img{
+	height: 20px;
+	width: 20px;
+}
+.dropdown:hover .dropdown-menu {
+    display: block;
+    transition: display 0.5s ease;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+	margin-top: 15px;
+}
+
+.dropdown-menu li {
+    display: block;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #e0e0e0;
+}
+.dropdown-menu p{
+	font-size: 14px;
+	color: rgb(27, 27, 27);
+}
+.section {
+	height: 100vh;
+	background-color: #f3f3f3;
+	width: 100%;
+	color: #333;
+	opacity: 0;
+	transform: translateY(20px);
+	transition: opacity 0.8s, transform 0.8s;
+}
+
+.section.active {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.categories {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding-left: 32px;
+}
+.categories a {
+	font-size: 16px;
+	color: #000;
+	text-decoration: none;
+	padding: 12px 16px;
+}
+.categories a:hover {
+	background-color: #ddddddc5;
+	color: rgb(0, 0, 0);
+	border-radius: 8px;
+}
+.wrapper {
+	justify-content: space-evenly;
+	padding-left: 15px;
+	width: 150px;
+}
+.carousel-container {
+	position: relative;
+	overflow: hidden;
+}
+.carousel {
+	display: flex;
+	transition: transform 0.5s ease-in-out;
+}
+.slide {
+	min-width: 100%;
+	height: 680px;
+	box-sizing: border-box;
+	position: relative;
+}
+.slide img {
+	object-fit: cover;
+	width: 100%;
+	height: 100%;
+}
+.navigation {
+	position: absolute;
+	top: 50%;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	transform: translateY(-50%);
+	background-color: transparent;
+}
+.prev,
+.next {
+	border: none;
+	padding: 35px 20px;
+	cursor: pointer;
+	font-size: 30px;
+	border-radius: 10px;
+	color: #d1d1d1;
+	background-color: transparent;
+}
+.prev:hover,
+.next:hover {
+	background-color: rgba(255, 255, 255, 0.3);
+}
+.dots {
+	display: flex;
+	gap: 10px;
+	justify-content: center;
+	position: relative;
+	bottom: 0px;
+	z-index: 1;
+}
+.dot {
+	width: 10px;
+	height: 10px;
+	background-color: rgb(29, 29, 29);
+	border-radius: 50%;
+	cursor: pointer;
+}
+.heading {
+	color: #000;
+	justify-content: space-between;
+	padding: 40px;
+}
+
+.heading button {
+	border: none;
+	cursor: pointer;
+}
+
+.card-container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px;
+	overflow: hidden;
+}
+
+.cards {
+	display: flex;
+	transition: transform 0.5s ease-in-out;
+}
+
+.card {
+	padding: 30px;
+	width: 270px;
+	height: 420px;
+	margin-right: 20px;
+	transition: box-shadow 0.3s ease;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	border-radius: 10px;
+}
+
+.card:hover {
+	transform: scale(1.03);
+	box-shadow: 0 99px 40px rgba(0, 0, 0, 0.01), 0 56px 33px rgba(0, 0, 0, 0.04),
+		0 25px 25px rgba(0, 0, 0, 0.07), 0 6px 14px rgba(0, 0, 0, 0.08),
+		0 0 0 rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+	object-fit: cover;
+}
+
+.card p {
+	color: #646668;
+}
+
+.card-container button {
+	font-size: 30px;
+	height: 60px;
+	width: 60px;
+	border-radius: 50%;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	background: linear-gradient(
+			0deg,
+			hsla(0, 0%, 100%, 0.4),
+			hsla(0, 0%, 100%, 0.4)
+		),
+		rgba(0, 0, 0, 0.4);
+	transition: 0.3s ease-out;
+	z-index: 1;
+	opacity: 0.5;
+	margin: 20px;
+}
+
+.card-container button:hover {
+	opacity: 1;
+}
+
+.custom-container {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.custom-cards {
+	display: flex;
+	justify-content: space-between;
+	transition: transform 0.5s ease-in-out;
+}
+
+.sound-card {
+	flex: 0 0 22%;
+	height: 200px;
+	box-sizing: border-box;
+	justify-content: center;
+	width: 100%;
+	height: 420px;
+	padding: 0;
+	margin-right: 20px;
+	transition: box-shadow 0.3s ease;
+	border-radius: 16px;
+	position: relative;
+	background-color: lightblue;
+	overflow: hidden;
+}
+
+.sound-card:hover {
+	transform: scale(1.03);
+	box-shadow: 0 99px 40px rgba(0, 0, 0, 0.01), 0 56px 33px rgba(0, 0, 0, 0.04),
+		0 25px 25px rgba(0, 0, 0, 0.07), 0 6px 14px rgba(0, 0, 0, 0.08),
+		0 0 0 rgba(0, 0, 0, 0.08);
+}
+
+.sound-card img {
+	height: 100%;
+	object-fit: cover;
+	border-radius: 16px;
+}
+
+.custom-play-btn {
+	position: absolute;
+	bottom: 10px;
+	right: 10px;
+	background-color: white;
+	padding: 5px;
+	border-radius: 50%;
+	cursor: pointer;
+}
+
+.custom-container button {
+	font-size: 30px;
+	height: 60px;
+	width: 60px;
+	border-radius: 50%;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	background: linear-gradient(
+			0deg,
+			hsla(0, 0%, 100%, 0.4),
+			hsla(0, 0%, 100%, 0.4)
+		),
+		rgba(0, 0, 0, 0.4);
+	transition: 0.3s ease-out;
+	z-index: 1;
+	opacity: 0.5;
+	margin: 20px;
+}
+
+.custom-container button:hover {
+	opacity: 1;
+}
+
+.mission {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	background: url(https://w1aws.lavamusic.com/lavamusic/EN/images/about-us/bg_1.jpg);
+	padding: 100px;
+	border-radius: 16px;
+	margin: 20px;
+	transition: 0.3s ease-out;
+}
+.mission:hover {
+	scale: 1.03;
+}
+.mission img,
+.mission p {
+	background: transparent;
+	padding: 30px 0;
+}
+.mission p {
+	color: #c7c7c7;
+	text-align: center;
+	font-size: 20px;
+}
+.missions h2 {
+	padding: 20px 0;
+}
+.mission .text {
+	height: 150px;
+	width: 80%;
+}
+.connections-cards {
+	padding: 30px;
+	display: flex;
+	justify-content: space-around;
+	margin-bottom: 80px;
+}
+.im-card {
+	transition: 0.3s ease-out;
+	box-shadow: 0 41px 25px rgba(0, 0, 0, 0.01), 0 18px 18px rgba(0, 0, 0, 0.02),
+		0 5px 10px rgba(0, 0, 0, 0.02), 0 0 0 rgba(0, 0, 0, 0.02);
+	padding: 30px 50px;
+	width: 180px;
+	height: 200px;
+	border-radius: 10px;
+}
+.im-card p {
+	font-size: 13px;
+	color: #646668;
+}
+.im-card:hover {
+	transform: scale(1.03);
+	box-shadow: 0 99px 40px rgba(0, 0, 0, 0.01), 0 56px 33px rgba(0, 0, 0, 0.04),
+		0 25px 25px rgba(0, 0, 0, 0.07), 0 6px 14px rgba(0, 0, 0, 0.08),
+		0 0 0 rgba(0, 0, 0, 0.08);
+}
+
+.footer {
+	bottom: 0;
+	padding: 40px 0;
+	margin: 0 30px;
+	display: flex;
+}
+.column {
+	margin-right: 20px;
+	width: 140px;
+	font-size: 16px;
+}
+.email p,
+.column p {
+	color: #000;
+	font-weight: 700;
+	font-size: 16px;
+	margin-bottom: 6px;
+	text-transform: uppercase;
+}
+.left a,
+.right p,
+.column a {
+	text-decoration: none;
+	color: #646668;
+	line-height: 2.5;
+}
+.column a:hover {
+	opacity: 0.7;
+}
+.contact {
+	display: flex;
+}
+.social p,
+.apps p {
+	font-weight: bold;
+	color: #000;
+	margin-bottom: 30px;
+}
+.social-links a img {
+	width: 30px;
+	height: 30px;
+	margin-right: 32px;
+}
+.social {
+	margin-right: 80px;
+}
+.email {
+	margin-top: 20px;
+}
+.bottom-nav {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 30px;
+}
+.right {
+	text-align: right;
+	width: 25%;
+	font-size: 16px;
+}
+.left {
+	width: 110px;
+	font-size: 16px;
+}

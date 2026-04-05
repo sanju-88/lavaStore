@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lava</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans">
+    <link rel="stylesheet" href="./styling/utility.css">
+    <link rel="stylesheet" href="./styling/style.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="./index.html"><img src="./assets/logo.svg" alt=""></a></li>
+            <li><a href="./store.html">Store</a>
+            <li class="dropdown"><a href="">LAVA ME</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./store.html">LAVA ME 4 Carbon</a></li>
+                    <li><a href="./store.html">LAVA ME 4 Spruce</a></li>
+                    <li><a href="./store.html">LAVA ME Play</a></li>
+                    <li><a href="./store.html">LAVA ME 3</a></li>
+                    <li><a href="./store.html">LAVA ME 2</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="./store.html">BLUE LAVA</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./store.html">BLUE LAVA Touch</a></li>
+                    <li><a href="./store.html">BLUE LAVA Original</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="">LAVA U</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">LAVA U</a></li>
+                </ul>
+            </li>
+            <li><a href="">Sounds & Loops</a></li>
+            <li><a href="">LAVA+</a></li>
+            <li class="dropdown"><a href="">Accessories</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">LAVA ME 4 Carbon</a></li>
+                    <li><a href="#">LAVA ME 4 Spruce</a></li>
+                    <li><a href="#">LAVA ME Play</a></li>
+                    <li><a href="#">LAVA ME 3</a></li>
+                    <li><a href="#">LAVA ME 2</a></li>
+                    <li><a href="#">BLUE LAVA</a></li>
+                    <li><a href="#">LAVA ME PRO</a></li>
+                    <li><a href="#">LAVA U</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="./support.html">Support</a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <p>Help center</p>
+                    </li>
+                    <li><a href="#">Payment methods</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">REturn & refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of use</a></li>
+                </ul>
+            </li>
+            <li><a href="./form.html"><img src="./assets/person.svg" alt=""></a></li>
+            <li><a href=""><img src="./assets/world.svg" alt=""></a></li>
+        </ul>
+    </nav>
+
+    <div id="section1">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="slide">
+                    <img src="https://attach-cdn.lavamusic.com/attach/10001/20231211/649b56106c07f26b6fd5e0916ae7eb80.webp"
+                        alt="Slide 1">
+                </div>
+                <div class="slide">
+                    <img src="https://w2aws.lavamusic.com/lavamusic/EN/images/home/OS_PC_LAVA-ME-4-Carbon_Banner.webp"
+                        alt="Slide 1">
+                </div>
+                <div class="slide">
+                    <img src="https://w1aws.lavamusic.com/lavamusic/EN/images/home/lavame3_2560.webp"
+                        alt="Slide 1">
+                </div>
+                <div class="slide">
+                    <img src="	https://w2aws.lavamusic.com/lavamusic/EN/images/home/OS_PC_LAVA-ME-4-Spruce_Banner.webp"
+                        alt="Slide 1">
+                </div>
+                <div class="slide">
+                    <img src="	https://w2aws.lavamusic.com/lavamusic/EN/images/home/OS_PC_LAVA-ME-PLAY_Banner.webp"
+                        alt="Slide 1">
+                </div>
+            </div>
+            <div class="navigation">
+                <button class="prev">❮</button>
+                <button class="next">❯</button>
+            </div>
+            <div class="dots"></div>
+        </div>
+    </div>
+
+    <div id="section2" class="section">
+        <div class="heading flex">
+            <h2>Shop Products</h2>
+            <button>Learn more ❯</button>
+        </div>
+        <div class="card-container">
+            <button class="prev-btn" onclick="changeCards(-1)">❮</button>
+            <div class="cards">
+                <!-- Cards will be added dynamically here using JavaScript -->
+            </div>
+            <button class="next-btn" onclick="changeCards(1)">❯</button>
+        </div>
+    </div>
+
+    <div id="section3" class="section">
+        <div class="heading flex">
+            <h2>Sounds & Loops</h2>
+            <button>Learn more ❯</button>
+        </div>
+        <div class="custom-container">
+            <button class="sound-prev-btn" onclick="changeCards(-1)">❮</button>
+            <div class="custom-cards">
+                <!-- Cards will be dynamically added here -->
+            </div>
+            <button class="sound-next-btn" onclick="changeCards(1)">❯</button>
+        </div>
+    </div>
+
+    <div class="missions">
+        <div class="heading">
+            <h2>Mission</h2>
+            <div class="mission">
+                <img style="filter: brightness(100);" height="80" width="80" src="./assets/logo.svg" alt="">
+                <img class="text" src="./assets/main.svg" alt="">
+                <p>
+                    Since 2014, our mission has always been to push the human music expression<br>forward.
+                    We do it by innovating products and services that inspire, develop,<br>and connect people across the
+                    world.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="connections">
+        <div class="heading flex">
+            <h2>Follow us</h2>
+        </div>
+        <div class="connections-cards">
+            <div class="im-card">
+                <img src="https://w1aws.lavamusic.com/lavamusic/EN/images/home/facebook-icon.svg" alt="">
+                <h3>Facebook</h3>
+                <p>Get the latest news from LAVAMUSIC.</p>
+            </div>
+            <div class="im-card">
+                <img src="https://w1aws.lavamusic.com/lavamusic/EN/images/home/ins-icon.svg" alt="">
+                <h3>Instagram</h3>
+                <p>Works played with LAVA products.</p>
+            </div>
+            <div class="im-card">
+                <img src="https://w2aws.lavamusic.com/lavamusic/EN/images/home/youtube-icon.svg" alt="">
+                <h3>YouTube</h3>
+                <p>Learn tips for using LAVA products.</p>
+            </div>
+            <div class="im-card">
+                <img src="https://w2aws.lavamusic.com/lavamusic/EN/images/home/tiktok-icon.svg" alt="">
+                <h3>Tiktok</h3>
+                <p>Learn about the latest trends in play.</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="column">
+            <p>Products</p>
+            <a href="#">LAVA ME 4 Carbon</a>
+            <a href="#">LAVA ME 4 Spruce</a>
+            <a href="#">LAVA ME Play</a>
+            <a href="#">BLUE Lava Touch</a>
+            <a href="#">BLUE LAVA</a>
+            <a href="#">Original</a>
+            <a href="#">LAVA ME 3</a>
+            <a href="#">LAVA ME 2</a>
+            <a href="#">LAVA ME PRO</a>
+            <a href="#">LAVA U</a>
+        </div>
+        <div class="column">
+            <p>LAVA MUSIC</p>
+            <a href="#">Mission</a>
+            <a href="#">Showcase</a>
+            <a href="#">Contact us</a>
+        </div>
+        <div class="column">
+            <p>Support</p>
+            <a href="#">Help center</a>
+            <a href="#">Shipping & Delivery</a>
+            <a href="#">Return & Refund Policy</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+        </div>
+        <div class="bind">
+            <div class="column">
+                <p>Cooperation</p>
+                <a href="#">Become a Dealer</a>
+            </div>
+            <div class="column">
+                <p>Shopping</p>
+                <a href="#">Retail store</a>
+                <a href="#">Amazon store</a>
+            </div>
+        </div>
+        <div class="other">
+            <div class="contact">
+                <div class="social">
+                    <p>Follow us</ap>
+                    <div class="social-links flex">
+                        <a href="#"><img src="./assets/fb.svg" alt=""></a>
+                        <a href="#"><img src="./assets/insta.svg" alt=""></a>
+                        <a href="#"><img src="./assets/yt.svg" alt=""></a>
+                        <a href="#"><img src="./assets/tt.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="apps">
+                    <p>APP</p>
+                    <div class="social-links flex">
+                        <a href="#"><img src="./assets/and.svg" alt=""></a>
+                        <a href="#"><img src="./assets/app.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+            <div class="email">
+                <p>Get the latest news from LAVA MUSIC</p>
+            </div>
+        </div>
+    </div>
+    <div class="bottom-nav">
+        <div class="left" style="display: block;">
+            <a href="#">-United States</a>
+            <a href="#">-English</a>
+        </div>
+        <div class="center">
+            <img width="50" height="50" src="./assets/logo.svg" alt="" srcset="">
+        </div>
+        <div class="right">
+            <p>© 2023 LAVA MUSIC - ALL RIGHTS RESERVED</p>
+            <p>Privacy Policy | Terms of use</p>
+        </div>
+    </div>
+
+    <script src="./scrpt.js"></script>
+</body>
+
+</html>
